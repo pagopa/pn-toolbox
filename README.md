@@ -10,6 +10,7 @@ Niente backend: ogni tool gira interamente nel browser.
 | Tool | Cosa fa | Sorgente |
 | --- | --- | --- |
 | [Analog Delivery Tracker](https://pagopa.github.io/pn-toolbox/tools/analogDeliveryTracker/) | lo storico di una spedizione analogica, da IUN o `trackingId` | [`tools/analogDeliveryTracker`](tools/analogDeliveryTracker/) |
+| [UTF-8 BOM Remover](https://pagopa.github.io/pn-toolbox/tools/utf-8_bom_remover/) | converte file da UTF-8 con BOM a UTF-8 senza BOM | [`tools/utf-8_bom_remover`](tools/utf-8_bom_remover/) |
 
 ---
 
