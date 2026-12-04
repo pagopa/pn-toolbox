@@ -1,0 +1,4 @@
+{
+  "name": "UTF-8 BOM Remover",
+  "description": "Converti file da UTF-8 con BOM → UTF-8"
+}
